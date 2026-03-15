@@ -7,14 +7,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Inter:wght@200;400&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-paper: #E6E2D3; /* Ivory paper tone */
+            --bg-paper: #E6E2D3; /* Avorio borghese */
             --imac-green: #2D4F3E;
             --text-dark: #1A1A1A;
             --gold-accent: #B5A642;
         }
         body, html { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; font-family: 'Inter', sans-serif; }
 
-        /* Splash Screen Intro */
+        /* Splash Screen - Henry Heffernan Style */
         #splash {
             position: fixed; top: 0; left: 0; width: 100%; height: 100%;
             background: #000; color: #fff; display: flex; flex-direction: column;
@@ -30,9 +30,28 @@
             transition: opacity 2s ease; position: relative;
         }
 
-        /* Framed Objects (Quadreria) */
+        /* I Quadri (Quadreria) */
         .art-frame {
             position: absolute; border: 12px solid #2F2F2F; box-shadow: 20px 20px 40px rgba(0,0,0,0.25);
             cursor: pointer; transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); background: #fff;
         }
-        .art-frame:hover { transform:
+        .art-frame:hover { transform: scale(1.05) translateY(-15px); border-color: var(--gold-accent); }
+        .label { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 0.85rem; margin-top: 10px; text-align: right; color: #555; }
+
+        /* iMac Workstation */
+        #imac-desk {
+            position: absolute; bottom: 10%; right: 5%; width: 380px; height: 300px;
+            background: var(--imac-green); border-radius: 15px; border: 8px solid #1a3328;
+            box-shadow: 0 50px 120px rgba(0,0,0,0.45); display: flex; flex-direction: column;
+            align-items: center; justify-content: center; color: white; cursor: pointer;
+        }
+
+        /* Atmosfera e Dettagli */
+        .desk-item { position: absolute; font-family: 'Inter'; font-size: 0.8rem; cursor: pointer; color: #444; }
+        #music-bar { position: fixed; bottom: 30px; left: 30px; font-size: 0.75rem; letter-spacing: 1.5px; color: #777; }
+
+        /* Modali Dossier */
+        .modal {
+            display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            width: 80%; max-width: 800px; background: #fff; padding: 60px;
+            box-shadow: 0 60px 200px rgba(0,0,0,0.4); z
