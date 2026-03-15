@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bianca Maria Boninsegni | Sovereign Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Inter:wght@200;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-paper: #E6E2D3; /* Ivory paper tone */
+            --imac-green: #2D4F3E;
+            --text-dark: #1A1A1A;
+            --gold-accent: #B5A642;
+        }
+        body, html { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; font-family: 'Inter', sans-serif; }
+
+        /* Splash Screen Intro */
+        #splash {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: #000; color: #fff; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; z-index: 1000;
+            transition: opacity 1.5s ease;
+        }
+        .intro-box { border: 1px solid #fff; padding: 60px; text-align: center; max-width: 500px; }
+
+        /* Studio Environment */
+        #studio {
+            opacity: 0; width: 100%; height: 100%; background: var(--bg-paper);
+            background-image: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.4) 0%, rgba(0,0,0,0.05) 100%);
+            transition: opacity 2s ease; position: relative;
+        }
+
+        /* Framed Objects (Quadreria) */
+        .art-frame {
+            position: absolute; border: 12px solid #2F2F2F; box-shadow: 20px 20px 40px rgba(0,0,0,0.25);
+            cursor: pointer; transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); background: #fff;
+        }
+        .art-frame:hover { transform:
